@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Retro Emulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="emulator">
+    <h1>🎮 Modern Retro Emulator</h1>
+    <div class="menu">
+      <button class="game-btn" onclick="launchGame('snake')">🐍 Snake Game</button>
+      <button class="game-btn" onclick="launchGame('tictactoe')">❌ Tic‑Tac‑Toe</button>
+    </div>
+    <div class="screen">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      <div id="ticTacToe" class="tic-tac-toe"></div>
+    </div>
+    <p id="instructions" class="instructions">Select a game to start!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
